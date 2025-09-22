@@ -1,0 +1,152 @@
+What documents are required for Birth Certificate?
+How much is the fee for Birth Certificate?
+What is the processing time for Birth Certificate?
+Which office is responsible for Birth Certificate?
+What documents are required for Death Certificate?
+How much is the fee for Death Certificate?
+What is the processing time for Death Certificate?
+Which office is responsible for Death Certificate?
+What documents are required for Marriage Registration?
+How much is the fee for Marriage Registration?
+What is the processing time for Marriage Registration?
+Which office is responsible for Marriage Registration?
+What documents are required for Land Transfer?
+How much is the fee for Land Transfer?
+What is the processing time for Land Transfer?
+Which office is responsible for Land Transfer?
+What documents are required for Business Registration?
+How much is the fee for Business Registration?
+What is the processing time for Business Registration?
+Which office is responsible for Business Registration?
+What documents are required for Migration Certificate?
+How much is the fee for Migration Certificate?
+What is the processing time for Migration Certificate?
+Which office is responsible for Migration Certificate?
+What documents are required for Birth Certificate?
+How much is the fee for Birth Certificate?
+What is the processing time for Birth Certificate?
+Which office is responsible for Birth Certificate?
+What documents are required for Death Certificate?
+How much is the fee for Death Certificate?
+What is the processing time for Death Certificate?
+Which office is responsible for Death Certificate?
+What documents are required for Marriage Registration?
+How much is the fee for Marriage Registration?
+What is the processing time for Marriage Registration?
+Which office is responsible for Marriage Registration?
+What documents are required for Land Transfer?
+How much is the fee for Land Transfer?
+What is the processing time for Land Transfer?
+Which office is responsible for Land Transfer?
+What documents are required for Business Registration?
+How much is the fee for Business Registration?
+What is the processing time for Business Registration?
+Which office is responsible for Business Registration?
+What documents are required for Migration Certificate?
+How much is the fee for Migration Certificate?
+What is the processing time for Migration Certificate?
+Which office is responsible for Migration Certificate?
+What documents are required for Birth Certificate?
+How much is the fee for Birth Certificate?
+What is the processing time for Birth Certificate?
+Which office is responsible for Birth Certificate?
+What documents are required for Death Certificate?
+How much is the fee for Death Certificate?
+What is the processing time for Death Certificate?
+Which office is responsible for Death Certificate?
+What documents are required for Marriage Registration?
+How much is the fee for Marriage Registration?
+What is the processing time for Marriage Registration?
+Which office is responsible for Marriage Registration?
+What documents are required for Land Transfer?
+How much is the fee for Land Transfer?
+What is the processing time for Land Transfer?
+Which office is responsible for Land Transfer?
+What documents are required for Business Registration?
+How much is the fee for Business Registration?
+What is the processing time for Business Registration?
+Which office is responsible for Business Registration?
+What documents are required for Migration Certificate?
+How much is the fee for Migration Certificate?
+What is the processing time for Migration Certificate?
+Which office is responsible for Migration Certificate?
+What documents are required for Birth Certificate?
+How much is the fee for Birth Certificate?
+What is the processing time for Birth Certificate?
+Which office is responsible for Birth Certificate?
+Citizenship of parents, hospital certificate, and ward recommendation letter. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for birth certificate is Rs. 50.
+Processing time for birth certificate is 7 working days.
+The responsible office for birth certificate is Ward Office.
+Citizenship of applicant, hospital death certificate, and ward recommendation. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for death certificate is Rs. 50.
+Processing time for death certificate is 7 working days.
+The responsible office for death certificate is Ward Office.
+Citizenship of bride and groom, marriage invitation card, and witnesses' citizenship copies. Fee: Rs. 100. Processing time: 10 days. Responsible office: Ward Office.
+The fee for marriage registration is Rs. 100.
+Processing time for marriage registration is 10 working days.
+The responsible office for marriage registration is Ward Office.
+Citizenship, land ownership certificate, tax clearance, and buyer-seller agreement. Fee: Rs. 500. Processing time: 15 days. Responsible office: Land Revenue Office.
+The fee for land transfer is Rs. 500.
+Processing time for land transfer is 15 working days.
+The responsible office for land transfer is Land Revenue Office.
+Citizenship, tax certificate, rental agreement, and two passport photos. Fee: Rs. 1000. Processing time: 20 days. Responsible office: Municipal Office.
+The fee for business registration is Rs. 1000.
+Processing time for business registration is 20 working days.
+The responsible office for business registration is Municipal Office.
+Citizenship, migration form, ward recommendation, and family certificate. Fee: Rs. 200. Processing time: 5 days. Responsible office: Ward Office.
+The fee for migration certificate is Rs. 200.
+Processing time for migration certificate is 5 working days.
+The responsible office for migration certificate is Ward Office.
+Citizenship of parents, hospital certificate, and ward recommendation letter. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for birth certificate is Rs. 50.
+Processing time for birth certificate is 7 working days.
+The responsible office for birth certificate is Ward Office.
+Citizenship of applicant, hospital death certificate, and ward recommendation. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for death certificate is Rs. 50.
+Processing time for death certificate is 7 working days.
+The responsible office for death certificate is Ward Office.
+Citizenship of bride and groom, marriage invitation card, and witnesses' citizenship copies. Fee: Rs. 100. Processing time: 10 days. Responsible office: Ward Office.
+The fee for marriage registration is Rs. 100.
+Processing time for marriage registration is 10 working days.
+The responsible office for marriage registration is Ward Office.
+Citizenship, land ownership certificate, tax clearance, and buyer-seller agreement. Fee: Rs. 500. Processing time: 15 days. Responsible office: Land Revenue Office.
+The fee for land transfer is Rs. 500.
+Processing time for land transfer is 15 working days.
+The responsible office for land transfer is Land Revenue Office.
+Citizenship, tax certificate, rental agreement, and two passport photos. Fee: Rs. 1000. Processing time: 20 days. Responsible office: Municipal Office.
+The fee for business registration is Rs. 1000.
+Processing time for business registration is 20 working days.
+The responsible office for business registration is Municipal Office.
+Citizenship, migration form, ward recommendation, and family certificate. Fee: Rs. 200. Processing time: 5 days. Responsible office: Ward Office.
+The fee for migration certificate is Rs. 200.
+Processing time for migration certificate is 5 working days.
+The responsible office for migration certificate is Ward Office.
+Citizenship of parents, hospital certificate, and ward recommendation letter. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for birth certificate is Rs. 50.
+Processing time for birth certificate is 7 working days.
+The responsible office for birth certificate is Ward Office.
+Citizenship of applicant, hospital death certificate, and ward recommendation. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for death certificate is Rs. 50.
+Processing time for death certificate is 7 working days.
+The responsible office for death certificate is Ward Office.
+Citizenship of bride and groom, marriage invitation card, and witnesses' citizenship copies. Fee: Rs. 100. Processing time: 10 days. Responsible office: Ward Office.
+The fee for marriage registration is Rs. 100.
+Processing time for marriage registration is 10 working days.
+The responsible office for marriage registration is Ward Office.
+Citizenship, land ownership certificate, tax clearance, and buyer-seller agreement. Fee: Rs. 500. Processing time: 15 days. Responsible office: Land Revenue Office.
+The fee for land transfer is Rs. 500.
+Processing time for land transfer is 15 working days.
+The responsible office for land transfer is Land Revenue Office.
+Citizenship, tax certificate, rental agreement, and two passport photos. Fee: Rs. 1000. Processing time: 20 days. Responsible office: Municipal Office.
+The fee for business registration is Rs. 1000.
+Processing time for business registration is 20 working days.
+The responsible office for business registration is Municipal Office.
+Citizenship, migration form, ward recommendation, and family certificate. Fee: Rs. 200. Processing time: 5 days. Responsible office: Ward Office.
+The fee for migration certificate is Rs. 200.
+Processing time for migration certificate is 5 working days.
+The responsible office for migration certificate is Ward Office.
+Citizenship of parents, hospital certificate, and ward recommendation letter. Fee: Rs. 50. Processing time: 7 days. Responsible office: Ward Office.
+The fee for birth certificate is Rs. 50.
+Processing time for birth certificate is 7 working days.
+The responsible office for birth certificate is Ward Office.
