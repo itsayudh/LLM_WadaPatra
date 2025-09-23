@@ -1,0 +1,1 @@
+Model achieves low perplexity (~3.3) but low EM/F1 due to small dataset and limited model size. Answers are often semantically correct but phrased differently.
