@@ -5,7 +5,7 @@ import torch.nn.functional as F
 
 
 class GPTConfig:
-    def __init__(self, vocab_size, n_layer=4, n_head=4, d_model=256, d_ff=1024, block_size=512, pad_id=0):
+    def __init__(self, vocab_size, n_layer=6, n_head=8, d_model=256, d_ff=1024, block_size=512, pad_id=0):
         self.vocab_size = vocab_size
         self.n_layer = n_layer
         self.n_head = n_head

@@ -6,9 +6,9 @@ DATA_DIR = Path("data")
 TOKEN_DIR = Path("tokenizer")
 TOKEN_DIR.mkdir(parents=True, exist_ok=True)
 
-INPUT = DATA_DIR / "charter_corpus_bilingual.txt"
+INPUT = DATA_DIR / "corpus.txt"
 MODEL_PREFIX = TOKEN_DIR / "spm"
-VOCAB_SIZE = 1037 # you can reduce to e.g., 8000 for smaller models
+VOCAB_SIZE = 1168 # you can reduce to e.g., 8000 for smaller models
 
 if not INPUT.exists():
     raise SystemExit("Error: data/charter_corpus.txt not found. Run extract_and_clean_pdf.py first.")

@@ -13,7 +13,7 @@ def main():
     batch_size = 8
     lr = 3e-4
     max_epochs = 10  # train longer later
-    vocab_size = 1037  # match tokenizer vocab
+    vocab_size = 1168  # match tokenizer vocab
     pad_id = 0
     train_csv = "data/train_split.csv"
     val_csv = "data/val_split.csv"

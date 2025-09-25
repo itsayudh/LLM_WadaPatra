@@ -1,0 +1,5000 @@
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What is the processing time for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+How much is the fee for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What documents are required for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+What documents are required for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Give me details about Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+What is the processing time for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Tell me requirements and fee for Land Transfer.
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Tell me requirements and fee for Death Certificate.
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Business Registration?
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Give me details about Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What documents are required for Death Certificate?
+Documents: Hospital record, Citizenship of deceased, Family citizenship
+Fee: Rs. 40
+Processing time: 2 days
+Responsible office: Ward Office
+What documents are required for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Tell me requirements and fee for Business Registration.
+Documents: Application form, Citizenship, PAN registration
+Fee: Rs. 1000
+Processing time: 10 days
+Responsible office: Municipality Office
+Tell me requirements and fee for Migration Certificate.
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+How much is the fee for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+Which office is responsible for Migration Certificate?
+Documents: Citizenship, Recommendation letter from Ward
+Fee: Rs. 75
+Processing time: 2 days
+Responsible office: Ward Office
+Which office is responsible for Land Transfer?
+Documents: Land ownership certificate, Citizenship, Tax clearance
+Fee: Rs. 500
+Processing time: 7 days
+Responsible office: Land Revenue Office
+How much is the fee for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Give me details about Birth Certificate.
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+Which office is responsible for Birth Certificate?
+Documents: Parent citizenship, Marriage certificate, Child's hospital record
+Fee: Rs. 50
+Processing time: 3 days
+Responsible office: Ward Office
+What is the processing time for Marriage Registration?
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+Tell me requirements and fee for Marriage Registration.
+Documents: Citizenship of bride and groom, Witnesses, Photos
+Fee: Rs. 100
+Processing time: 5 days
+Responsible office: Ward Office
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को शुल्क कति हुन्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को प्रक्रिया समय कति लाग्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता बारे जानकारी दिनुहोस्।
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+व्यवसाय दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र को शुल्क कति हुन्छ?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता बारे जानकारी दिनुहोस्।
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र का लागि आवश्यक कागजात के–के हुन्?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता बारे जानकारी दिनुहोस्।
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी बारे जानकारी दिनुहोस्।
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात के–के हुन्?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी को जिम्मेवार कार्यालय कुन हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को प्रक्रिया समय कति लाग्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को शुल्क कति हुन्छ?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+जग्गा नामसारी को शुल्क कति हुन्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जग्गा नामसारी का लागि आवश्यक कागजात र शुल्क के हो?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय
+जन्म दर्ता को शुल्क कति हुन्छ?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र बारे जानकारी दिनुहोस्।
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+विवाह दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दुलाहा-दुलहीको नागरिकता, साक्षी, फोटो
+शुल्क: रु. १००
+प्रक्रिया समय: ५ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+मृत्यु दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+बसाइँ सराइ प्रमाणपत्र को जिम्मेवार कार्यालय कुन हो?
+कागजात: नागरिकता, वडा सिफारिस पत्र
+शुल्क: रु. ७५
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जन्म दर्ता का लागि आवश्यक कागजात के–के हुन्?
+कागजात: बुबा–आमाको नागरिकता, विवाह दर्ता प्रमाणपत्र, बच्चाको अस्पताल प्रमाण
+शुल्क: रु. ५०
+प्रक्रिया समय: ३ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+व्यवसाय दर्ता को जिम्मेवार कार्यालय कुन हो?
+कागजात: दरखास्त फारम, नागरिकता, प्यान दर्ता
+शुल्क: रु. १०००
+प्रक्रिया समय: १० दिन
+जिम्मेवार कार्यालय: नगरपालिका कार्यालय
+मृत्यु दर्ता को शुल्क कति हुन्छ?
+कागजात: अस्पताल प्रमाण, मृतकको नागरिकता, परिवारको नागरिकता
+शुल्क: रु. ४०
+प्रक्रिया समय: २ दिन
+जिम्मेवार कार्यालय: वडा कार्यालय
+जग्गा नामसारी को प्रक्रिया समय कति लाग्छ?
+कागजात: जग्गा प्रमाण, नागरिकता, कर चुक्ता प्रमाण
+शुल्क: रु. ५००
+प्रक्रिया समय: ७ दिन
+जिम्मेवार कार्यालय: मालपोत कार्यालय

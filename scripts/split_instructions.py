@@ -4,7 +4,7 @@ from pathlib import Path
 from sklearn.model_selection import train_test_split
 
 DATA_DIR = Path("data")
-IN_FILE = DATA_DIR / "instructions.csv"
+IN_FILE = DATA_DIR / "qa_dataset.csv"
 
 TRAIN_OUT = DATA_DIR / "train_split.csv"
 VAL_OUT   = DATA_DIR / "val_split.csv"

@@ -1,28 +1,20 @@
-# scripts/make_english_corpus.py
 import pandas as pd
-from pathlib import Path
 
-DATA_DIR = Path("data")
-instr_file = DATA_DIR / "instructions.csv"
-out_file = DATA_DIR / "english_corpus.txt"
+# Load new QA dataset
+df = pd.read_csv("data/qa_dataset.csv")
 
-def main():
-    if not instr_file.exists():
-        raise FileNotFoundError("data/instructions.csv not found. Please add it first.")
+# Collect both instructions (questions) and answers
+lines = []
 
-    df = pd.read_csv(instr_file)
+for _, row in df.iterrows():
+    q = str(row["instruction"]).strip()
+    a = str(row["answer"]).strip()
+    lines.append(q)
+    lines.append(a)
 
-    english_rows = df[df["lang"] == "EN"]
-    english_texts = (
-        english_rows["instruction"].dropna().tolist()
-        + english_rows["answer"].dropna().tolist()
-    )
+# Save into a plain text corpus file
+with open("data/corpus.txt", "w", encoding="utf-8") as f:
+    for line in lines:
+        f.write(line + "\n")
 
-    with open(out_file, "w", encoding="utf-8") as f:
-        for line in english_texts:
-            f.write(str(line).strip() + "\n")
-
-    print(f"Wrote {len(english_texts)} English lines to {out_file}")
-
-if __name__ == "__main__":
-    main()
+print(f"✅ Corpus saved to data/corpus.txt with {len(lines)} lines")

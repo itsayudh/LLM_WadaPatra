@@ -10,7 +10,7 @@ def normalize_numbers(text):
     return text
 
 def main():
-    corpus_file = Path("data/charter_corpus.txt")
+    corpus_file = Path("data/corpus.txt")
     if not corpus_file.exists():
         raise SystemExit("Corpus file not found. Run extract_and_clean_pdf.py first.")
 
